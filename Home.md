@@ -48,7 +48,7 @@ For each item (image, pdf or whatever) in the filesystem, a database record is c
 ### FlySystem
 Currently the new setup includes "preliminary support" for FlySystem, meaning that there is an interface `MediaModelFileAdapterInterfaceFlysystem` that is kept in sync with the FlySystem adapter `AdapterInterface` and which is used by the `com_media` component. This is pending, until all other features have finished.
 
-*Involved: Jisse Reitsma*
+*Involved: Marco Dings, Jisse Reitsma*
 
 ### Tree navigation
 The original MVC structure of navigating through files has been revamped, replacing for instance IFRAMEs with AJAX calls. There are still some pending features to mark the functionality as stable:
