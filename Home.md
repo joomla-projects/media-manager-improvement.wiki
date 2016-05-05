@@ -1,0 +1,89 @@
+This wiki contains details of the temporary project for improving the Joomla Media Manager. This project is a clone of https://github.com/joomla-projects/media-manager-improvement and its commits are meant to be merged back into that original repository.
+
+**WARNING**: If you have PRs on the code, make sure to submit them to the original `joomla-projects/media-manager-improvement` repository, not this project. This repository might be obsolete very soon.
+
+## Current
+This is not a "new" Media Manager but rather a cleanup. Currently the clone contains the following:
+
+- Plugin events: Also see the following repos:
+    - https://github.com/yireo/plg_media_example
+    - https://github.com/yireo/plg_media-editor_example
+- Item views
+- Improved navigation tree
+- Preliminary support for FlySystem
+- Database entries for media
+
+## Pending
+### Media Editor
+Following the example of https://github.com/yireo/plg_media-editor_example, a real life plugin needs to be developed, that allows people to manipulate images in a good way. Ideally this would be some kind of reusable jQuery plugin that can easily be implemented.
+
+- All media types (`pdf`, `video`, `image`)
+- Image specific (`image`)
+    - Rotating
+    - Filtering
+    - Scaling
+    - Etcetera
+
+*Involved: Sander Potjer, Elmar Plantenga, Joris Stolker, Christiaan Klatte*
+
+### Media Type
+The new setup allows for the introduction of new types. The types `pdf`, `video` and `image` have already been incorporated, but the idea is to also work on `svg` support because it is the most complex and needs to be most flexible. It is a perfect test-case to see if things are working as they should.
+
+- Item parameters (how to build the SVG in frontend)
+- JLayout specific for 1 item
+- ACL support per item / per upload
+
+*Involved: Marco Dings, Jisse Reitsma*
+
+### Database
+For each item (image, pdf or whatever) in the filesystem, a database record is created. This works, but some more things need to be fixed:
+
+- Additional fields for ACLs, parameters, etc
+- A brainstorm on the consequences of FlySystem on the current layout
+- Cleaning up old records for deleted files (via a button)
+- Upload new files via FTP and synchronize database (via a button)
+
+*Involved: Jisse Reitsma, Niels Nübel, Marco Dings*
+
+### FlySystem
+Currently the new setup includes "preliminary support" for FlySystem, meaning that there is an interface `MediaModelFileAdapterInterfaceFlysystem` that is kept in sync with the FlySystem adapter `AdapterInterface` and which is used by the `com_media` component. This is pending, until all other features have finished.
+
+*Involved: Jisse Reitsma*
+
+### Tree navigation
+The original MVC structure of navigating through files has been revamped, replacing for instance IFRAMEs with AJAX calls. There are still some pending features to mark the functionality as stable:
+
+- Click on folder in main view does not open up that folder
+- Original functionality needs to be restored (not code-wise, but only GUI-wise)
+- Lazy loading of images
+- Large images slow down speed too much. Either set maximum or autocreate thumbnails
+
+*Involved: Dimitris Grammatikogiannis*
+
+### Fix modal popup
+The current work has broken the functionality of the modal popup to insert images into other components (like `com_content`). This needs to be fixed and possibly improved.
+
+- Restore original functionality
+- Add ACL support to limit uploads per media type (example: `svg`)
+
+*Involved: ...?*
+
+### Testing
+Well, testing everything.
+
+*Involved: Rene Kreijveld, Elisa Foltyn, Joris Stolker*
+
+### Other ideas
+- Check Ark Media Manager for example
+- Herman van Peeren created some kind of plugin (unconfirmed by me)
+- Move various classes from `com_media` to namespaced Joomla Framework classes
+
+## Preview
+You can checkout this project by using this repo to checkout your sources directly. Alternatively, you can also use the site I have setup. Mail jisse@yireo.com for backend access:
+http://joomlamediamanager.yireo-dev.com/administrator/
+
+## History
+- Original PR by Buddhima
+- Code sprint of Peter van Westen en Jisse Reitsma (mid 2015, FAILED)
+- Code sprint of Dimitris Grammatikogiannis and Jisse Reitsma (current)
+- Google Summer of Code: Abu Huraira Bin Aman ([GSOC](https://docs.joomla.org/GSOC_2016_Project_Ideas))
