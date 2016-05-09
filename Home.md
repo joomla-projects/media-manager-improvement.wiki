@@ -71,7 +71,7 @@ The current work has broken the functionality of the modal popup to insert image
 ### Testing
 Well, testing everything.
 
-*Involved: Rene Kreijveld, Elisa Foltyn, Joris Stolker*
+*Involved: Rene Kreijveld, Elisa Foltyn, Joris Stolker, Wilco Alsemgeest*
 
 ### Other ideas
 - Check Ark Media Manager for example
