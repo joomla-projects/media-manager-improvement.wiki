@@ -77,6 +77,11 @@ Well, testing everything.
 - Check Ark Media Manager for example
 - Herman van Peeren created some kind of plugin (unconfirmed by me)
 - Move various classes from `com_media` to namespaced Joomla Framework classes
+- Autoselect image on upload (https://issues.joomla.org/tracker/joomla-cms/9695)
+- Support filenames with UTF-8 characters (https://issues.joomla.org/tracker/joomla-cms/9256)
+- Friendlier feedback on server upload settings??? (https://issues.joomla.org/tracker/joomla-cms/8938)
+- Override files and create folders in popup window (https://issues.joomla.org/tracker/joomla-cms/5795)
+- Load CSS for popup window properly in frontend (https://issues.joomla.org/tracker/joomla-cms/5790)
 
 ## Preview
 You can checkout this project by using this repo to checkout your sources directly. Alternatively, you can also use the site I have setup. Mail jisse@yireo.com for backend access:
