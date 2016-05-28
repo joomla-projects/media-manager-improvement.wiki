@@ -51,12 +51,13 @@ Currently the new setup includes "preliminary support" for FlySystem, meaning th
 ### Tree navigation
 The original MVC structure of navigating through files has been revamped, replacing for instance IFRAMEs with AJAX calls. There are still some pending features to mark the functionality as stable:
 
-- Click on folder in main view does not open up that folder
-- Original functionality needs to be restored (not code-wise, but only GUI-wise)
+- Delete button is broken
+- Upload has not yet been tested
+- Create Folder has not yet been tested
 - Lazy loading of images
 - Large images slow down speed too much. Either set maximum or autocreate thumbnails
 
-*Involved: Dimitris Grammatikogiannis, Jisse Reitsma*
+*Involved: (Dimitris Grammatikogiannis), Jisse Reitsma*
 
 ### Fix modal popup
 The current work has broken the functionality of the modal popup to insert images into other components (like `com_content`). This needs to be fixed and possibly improved.
