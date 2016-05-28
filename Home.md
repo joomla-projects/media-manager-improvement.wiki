@@ -1,7 +1,5 @@
 This wiki contains details of the temporary project for improving the Joomla Media Manager. This project is a clone of https://github.com/joomla-projects/media-manager-improvement and its commits are meant to be merged back into that original repository.
 
-**WARNING**: If you have PRs on the code, make sure to submit them to the original `joomla-projects/media-manager-improvement` repository, not this project. This repository might be obsolete very soon.
-
 ## Current
 This is not a "new" Media Manager but rather a cleanup. Currently the clone contains the following:
 
@@ -58,13 +56,18 @@ The original MVC structure of navigating through files has been revamped, replac
 - Lazy loading of images
 - Large images slow down speed too much. Either set maximum or autocreate thumbnails
 
-*Involved: Dimitris Grammatikogiannis*
+*Involved: Dimitris Grammatikogiannis, Jisse Reitsma*
 
 ### Fix modal popup
 The current work has broken the functionality of the modal popup to insert images into other components (like `com_content`). This needs to be fixed and possibly improved.
 
 - Restore original functionality
 - Add ACL support to limit uploads per media type (example: `svg`)
+
+*Involved: Jisse Reitsma*
+
+### Webdesign cleanup
+Numerous HTML elements have gotten `style` attributes during the process of refactoring. All styling needs to be moved to CSS (and LESS?), all `style` attributes should be removed from HTML and in general, better styling needs to be applied.
 
 *Involved: ...?*
 
@@ -74,8 +77,8 @@ Well, testing everything.
 *Involved: Rene Kreijveld, Elisa Foltyn, Joris Stolker, Wilco Alsemgeest*
 
 ### Other ideas
-- Check Ark Media Manager for example
-- Herman van Peeren created some kind of plugin (unconfirmed by me)
+- (Check Ark Media Manager for example)
+- Herman van Peeren created some kind of plugin (unconfirmed, link?)
 - Move various classes from `com_media` to namespaced Joomla Framework classes
 - Autoselect image on upload (https://issues.joomla.org/tracker/joomla-cms/9695)
 - Support filenames with UTF-8 characters (https://issues.joomla.org/tracker/joomla-cms/9256)
