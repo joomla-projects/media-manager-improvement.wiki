@@ -86,6 +86,7 @@ Well, testing everything.
 - Friendlier feedback on server upload settings??? (https://issues.joomla.org/tracker/joomla-cms/8938)
 - Override files and create folders in popup window (https://issues.joomla.org/tracker/joomla-cms/5795)
 - Load CSS for popup window properly in frontend (https://issues.joomla.org/tracker/joomla-cms/5790)
+- Drag and drop support in files view
 
 ## Preview
 You can checkout this project by using this repo to checkout your sources directly. Alternatively, you can also use the site I have setup. Mail jisse@yireo.com for backend access:
