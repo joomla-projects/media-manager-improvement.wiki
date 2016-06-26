@@ -52,9 +52,10 @@ Currently the new setup includes "preliminary support" for FlySystem, meaning th
 ### Tree navigation
 The original MVC structure of navigating through files has been revamped, replacing for instance IFRAMEs with AJAX calls. There are still some pending features to mark the functionality as stable:
 
-- Delete button is broken
-- Upload has not yet been tested
-- Create Folder has not yet been tested
+Current issues:
+- ~~Delete button is broken~~
+- ~~Upload has not yet been tested~~
+- ~~Create Folder has not yet been tested~~
 - Lazy loading of images
 - Large images slow down speed too much. Either set maximum or autocreate thumbnails
 
@@ -63,7 +64,7 @@ The original MVC structure of navigating through files has been revamped, replac
 ### Fix modal popup
 The current work has broken the functionality of the modal popup to insert images into other components (like `com_content`). This needs to be fixed and possibly improved.
 
-- Restore original functionality
+- ~~Restore original functionality~~
 - Add ACL support to limit uploads per media type (example: `svg`)
 
 *Involved: Jisse Reitsma*
@@ -79,7 +80,7 @@ Well, testing everything.
 *Involved: Rene Kreijveld, Elisa Foltyn, Joris Stolker, Wilco Alsemgeest*
 
 ### Other ideas
-- (Check Ark Media Manager for example)
+- ~~Check Ark Media Manager for example~~
 - Herman van Peeren created some kind of plugin (unconfirmed, link?)
 - Move various classes from `com_media` to namespaced Joomla Framework classes
 - Autoselect image on upload (https://issues.joomla.org/tracker/joomla-cms/9695)
