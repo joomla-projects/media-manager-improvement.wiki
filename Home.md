@@ -17,11 +17,7 @@ This is not a "new" Media Manager but rather a cleanup. Currently the clone cont
 Following the example of https://github.com/yireo/plg_media-editor_example, a real life plugin needs to be developed, that allows people to manipulate images in a good way. Ideally this would be some kind of reusable jQuery plugin that can easily be implemented.
 
 - All media types (`pdf`, `video`, `image`)
-- Image specific (`image`)
-    - Rotating
-    - Filtering
-    - Scaling
-    - Etcetera
+- Image specific (`image`): Rotating, filtering, scaling
 
 *Involved: Jisse Reitsma, Elmar Plantenga*
 
