@@ -47,7 +47,9 @@ For each item (image, pdf or whatever) in the filesystem, a database record is c
 *Involved: Jisse Reitsma, Niels Nübel, Marco Dings*
 
 ### FlySystem
-Currently the new setup includes "preliminary support" for FlySystem, meaning that there is an interface `MediaModelFileAdapterInterfaceFlysystem` that is kept in sync with the FlySystem adapter `AdapterInterface` and which is used by the `com_media` component. This is pending, until all other features have finished.
+Currently the new setup includes "preliminary support" for FlySystem, meaning that there is an interface `MediaModelFileAdapterInterfaceFlysystem` that is kept in sync with the FlySystem adapter `AdapterInterface` and which is used by the `com_media` component.
+
+This is pending, until all other features have finished.
 
 *Involved: Marco Dings, Jisse Reitsma*
 
