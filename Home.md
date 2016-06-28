@@ -23,7 +23,7 @@ Following the example of https://github.com/yireo/plg_media-editor_example, a re
     - Scaling
     - Etcetera
 
-*Involved: Elmar Plantenga*
+*Involved: Jisse Reitsma, Elmar Plantenga*
 
 ## Pending
 
