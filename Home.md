@@ -85,9 +85,7 @@ Well, testing everything.
 ## Pending (long term)
 
 ### FlySystem
-Currently the new setup includes "preliminary support" for FlySystem, meaning that there is an interface `MediaModelFileAdapterInterfaceFlysystem` that is kept in sync with the FlySystem adapter `AdapterInterface` and which is used by the `com_media` component.
-
-This is pending, until all other features have finished.
+Implement support for FlySystem, to add support Dropbox, S3 / AWS, Google Drive. This requires a solid OOP approach of file handling. This will raise requirements to PHP 5.6.
 
 *Involved: Marco Dings, Jisse Reitsma*
 
