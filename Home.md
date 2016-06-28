@@ -13,7 +13,6 @@ This is not a "new" Media Manager but rather a cleanup. Currently the clone cont
 - Drag & Drop behavior
 - Create subfolders automatically ("folder1/folder2/folder3")
 
-## Pending
 ### Media Editor
 Following the example of https://github.com/yireo/plg_media-editor_example, a real life plugin needs to be developed, that allows people to manipulate images in a good way. Ideally this would be some kind of reusable jQuery plugin that can easily be implemented.
 
@@ -24,7 +23,9 @@ Following the example of https://github.com/yireo/plg_media-editor_example, a re
     - Scaling
     - Etcetera
 
-*Involved: Sander Potjer, Elmar Plantenga, Joris Stolker, Christiaan Klatte*
+*Involved: Elmar Plantenga*
+
+## Pending
 
 ### Media Type
 The new setup allows for the introduction of new types. The types `pdf`, `video` and `image` have already been incorporated, but the idea is to also work on `svg` support because it is the most complex and needs to be most flexible. It is a perfect test-case to see if things are working as they should.
