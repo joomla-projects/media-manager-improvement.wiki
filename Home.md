@@ -25,7 +25,7 @@ Following the example of https://github.com/yireo/plg_media-editor_example, a re
 
 *Involved: Jisse Reitsma, Elmar Plantenga*
 
-## Pending
+## Pending (short term)
 
 ### Media Type
 The new setup allows for the introduction of new types. The types `pdf`, `video` and `image` have already been incorporated, but the idea is to also work on `svg` support because it is the most complex and needs to be most flexible. It is a perfect test-case to see if things are working as they should.
@@ -46,12 +46,8 @@ For each item (image, pdf or whatever) in the filesystem, a database record is c
 
 *Involved: Jisse Reitsma, Niels Nübel, Marco Dings*
 
-### FlySystem
-Currently the new setup includes "preliminary support" for FlySystem, meaning that there is an interface `MediaModelFileAdapterInterfaceFlysystem` that is kept in sync with the FlySystem adapter `AdapterInterface` and which is used by the `com_media` component.
-
-This is pending, until all other features have finished.
-
-*Involved: Marco Dings, Jisse Reitsma*
+### Flysystem
+Add preliminary Flysystem support. (Also see "Long term").
 
 ### Tree navigation
 The original MVC structure of navigating through files has been revamped, replacing for instance IFRAMEs with AJAX calls. There are still some pending features to mark the functionality as stable:
@@ -60,6 +56,7 @@ Current issues:
 - ~~Delete button is broken~~
 - ~~Upload has not yet been tested~~
 - ~~Create Folder has not yet been tested~~
+- Drag & Drop file upload
 - Lazy loading of images
 - Large images slow down speed too much. Either set maximum or autocreate thumbnails
 
@@ -82,6 +79,15 @@ Numerous HTML elements have gotten `style` attributes during the process of refa
 Well, testing everything.
 
 *Involved: Rene Kreijveld, Elisa Foltyn, Joris Stolker, Wilco Alsemgeest*
+
+## Pending (long term)
+
+### FlySystem
+Currently the new setup includes "preliminary support" for FlySystem, meaning that there is an interface `MediaModelFileAdapterInterfaceFlysystem` that is kept in sync with the FlySystem adapter `AdapterInterface` and which is used by the `com_media` component.
+
+This is pending, until all other features have finished.
+
+*Involved: Marco Dings, Jisse Reitsma*
 
 ### Other ideas
 - ~~Check Ark Media Manager for example~~
