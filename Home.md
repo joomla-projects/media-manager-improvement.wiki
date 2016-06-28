@@ -36,14 +36,20 @@ The new setup allows for the introduction of new types. The types `pdf`, `video`
 For each item (image, pdf or whatever) in the filesystem, a database record is created. This works, but some more things need to be fixed:
 
 - Additional fields for ACLs, parameters, etc
-- A brainstorm on the consequences of FlySystem on the current layout
 - Cleaning up old records for deleted files (via a button)
 - Upload new files via FTP and synchronize database (via a button)
 
 *Involved: Jisse Reitsma, Niels Nübel, Marco Dings*
 
 ### Flysystem
-Add preliminary Flysystem support. (Also see "Long term").
+Add preliminary Flysystem support: Currently the new setup includes "preliminary support" for FlySystem, meaning that there is an interface `MediaModelFileAdapterInterfaceFlysystem` that is kept in sync with the FlySystem adapter `AdapterInterface` and which is used by the `com_media` component.
+
+- Create new OOP based alternative for `JFile`
+- A brainstorm on the consequences of FlySystem on the current table layout
+
+Also see "Long term".
+
+*Involved: Jisse Reitsma, Marco Dings*
 
 ### Tree navigation
 The original MVC structure of navigating through files has been revamped, replacing for instance IFRAMEs with AJAX calls. There are still some pending features to mark the functionality as stable:
