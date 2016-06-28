@@ -89,7 +89,7 @@ Implement support for FlySystem, to add support Dropbox, S3 / AWS, Google Drive.
 
 *Involved: Marco Dings, Jisse Reitsma*
 
-### Other ideas
+### Other ideas / issues
 - ~~Check Ark Media Manager for example~~
 - Herman van Peeren created some kind of plugin (unconfirmed, link?)
 - Move various classes from `com_media` to namespaced Joomla Framework classes
