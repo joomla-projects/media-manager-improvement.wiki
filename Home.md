@@ -30,7 +30,7 @@ Following the example of https://github.com/yireo/plg_media-editor_example, a re
 - Error COM_MEDIA_ERROR_NO_FILE_IN_DB when loading new images (Jisse Reitsma, fix July 15th)
 
 ### Media Type
-The new setup allows for the introduction of new types. The types `pdf`, `video` and `image` have already been incorporated, but the idea is to also work on `svg` support because it is the most complex and needs to be most flexible. It is a perfect test-case to see if things are working as they should.
+The new setup allows for the introduction of new types. The types `pdf`, `video` and `image` have already been incorporated, but the idea is to also work on `svg` support because it is the most complex and needs to be most flexible. It is a perfect test-case to see if things are working as they should. Other cases are responsive images.
 
 - Item parameters (how to build the SVG in frontend)
 - JLayout specific for 1 item
