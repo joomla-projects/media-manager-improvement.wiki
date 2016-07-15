@@ -8,7 +8,7 @@ For each item (`image`, `pdf` or whatever) in the filesystem, a database record 
   - Marco creates inotify script
 
 - Virtual images: Output image using PHP streaming
-- Add fields for version, category, `hits`, metadata, language to `#__media_files`
+- Add fields for version, category, `hits`, `language` to `#__media_files`
 - New table: `#__media_attributes` with `media_files_id`, `media_type`, `key`, `value` to store stuff like ALT tag, video height, label, etcetera instead of storing in `params` field (because in separate table the data can be searched faster).
 
 ### Options for file location
@@ -28,14 +28,11 @@ For each item (`image`, `pdf` or whatever) in the filesystem, a database record 
 
 ### Conventions for filename standards while uploading:
 - Language indication: `FILENAME_en-GB.jpg` / `FOLDER/en-GB/FILENAME.jpg`
-- No language code means default language for database entry
+- No language code means a language field `*` for the database record
 
 ### SFTP Upload for Hashed filenames
 - Files are uploaded using SFTP to `/images` with option for subfolders (example: `images/products/honda.jpg`)
 - Files are automatically moved to `/files` with hash based upon original location in `images/` (example: `files/cda9879878787878bb78b7b77b.jpg`) and a database record is created
 - Images are served with an URL from `/images` (example: http://example.com/images/products/honda.jpg)
 - Image is rewritten using an `.htaccess` rewrite (example: `images/index.php?file=products/honda.jpg`)
-- PHP script outputs actual file (example: `files/cda9879878787878bb78b7b77b.jpg`)
-
-### Multilingual
-@todo: different language-specific image names
+- PHP script outputs actual file (example: `files/cda9879878787878bb78b7b77b.jpg`
