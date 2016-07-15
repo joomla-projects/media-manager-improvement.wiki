@@ -51,7 +51,7 @@ For each item (image, pdf or whatever) in the filesystem, a database record is c
 ### Flysystem
 Add preliminary Flysystem support: Currently the new setup includes "preliminary support" for FlySystem, meaning that there is an interface `MediaModelFileAdapterInterfaceFlysystem` that is kept in sync with the FlySystem adapter `AdapterInterface` and which is used by the `com_media` component.
 
-- Create new OOP based alternative for `JFile`
+- Create new OOP based alternative for `JFile` (https://github.com/joomla-framework/filesystem)
 - A brainstorm on the consequences of FlySystem on the current table layout
 
 Also see "Long term".
@@ -100,7 +100,7 @@ Implement support for FlySystem, to add support Dropbox, S3 / AWS, Google Drive.
 
 ### Other ideas / issues
 - ~~Check Ark Media Manager for example~~
-- Herman van Peeren created some kind of plugin (unconfirmed, link?)
+- Herman Peeren created some kind of plugin (unconfirmed, link?)
 - Move various classes from `com_media` to namespaced Joomla Framework classes
 - Autoselect image on upload (https://issues.joomla.org/tracker/joomla-cms/9695)
 - Support filenames with UTF-8 characters (https://issues.joomla.org/tracker/joomla-cms/9256)
