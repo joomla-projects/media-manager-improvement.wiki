@@ -9,7 +9,7 @@ For each item (`image`, `pdf` or whatever) in the filesystem, a database record 
 
 - Virtual images: Output image using PHP streaming
 - Add fields for version, category, `hits`, metadata, language to `#__media_files`
-- New table: `#__media_atributes` with `media_files_id`, `media_type`, key, value to store stuff like ALT tag, video height, label etc. instead of storing in params field (because in separate table the data can be searched faster).
+- New table: `#__media_atributes` with `media_files_id`, `media_type`, `key`, `value` to store stuff like ALT tag, video height, label etc. instead of storing in params field (because in separate table the data can be searched faster).
 
 ### Options for file location
 - **Original folder location without images/index.php and images/.htaccess** (default): 
