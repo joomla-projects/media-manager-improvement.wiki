@@ -9,6 +9,7 @@ For each item (`image`, `pdf` or whatever) in the filesystem, a database record 
 
 - Virtual images: Output image using PHP streaming
 - Add fields for version, category, hits, metadata, language to #__media_files
+- ALT tag via array in attribs/params/metadata or in separate database table
 
 ### Options for file location
 - **Original folder location without images/index.php and images/.htaccess** (default): 
