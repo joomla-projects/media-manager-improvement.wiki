@@ -79,12 +79,12 @@ The current work has broken the functionality of the modal popup to insert image
 - ~~Restore original functionality~~
 - Add ACL support to limit uploads per media type (example: `svg`)
 
-*Involved: Jisse Reitsma*
+*Involved: Jisse Reitsma, Christiaan Klatte*
 
 ### Webdesign cleanup
 Numerous HTML elements have gotten `style` attributes during the process of refactoring. All styling needs to be moved to CSS (and LESS?), all `style` attributes should be removed from HTML and in general, better styling needs to be applied.
 
-*Involved: ...?*
+*Involved: Christiaan Klatte*
 
 ### Testing
 Well, testing everything.
