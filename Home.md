@@ -100,6 +100,7 @@ Implement support for FlySystem, to add support Dropbox, S3 / AWS, Google Drive.
 - Move various classes from `com_media` to namespaced Joomla Framework classes
 - Autoselect image on upload (https://issues.joomla.org/tracker/joomla-cms/9695)
 - Support filenames with UTF-8 characters (https://issues.joomla.org/tracker/joomla-cms/9256)
+- Decide what to do with filenames with funky characters, think of spaces, slashes and extended characters
 - Friendlier feedback on server upload settings??? (https://issues.joomla.org/tracker/joomla-cms/8938)
 - Override files and create folders in popup window (https://issues.joomla.org/tracker/joomla-cms/5795)
 - Load CSS for popup window properly in frontend (https://issues.joomla.org/tracker/joomla-cms/5790)
