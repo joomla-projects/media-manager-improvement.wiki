@@ -8,8 +8,7 @@ For each item (`image`, `pdf` or whatever) in the filesystem, a database record 
   - Marco creates inotify script
 
 - Virtual images: Output image using PHP streaming
-- Additional fields for ACLs, parameters, multilingual, versioning, etc
-
+- Add fields for version, category, hits, metadata, language to #__media_files
 
 ### Options for file location
 - **Original folder location without images/index.php and images/.htaccess** (default): 
