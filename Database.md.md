@@ -9,7 +9,7 @@ For each item (`image`, `pdf` or whatever) in the filesystem, a database record 
 
 - Virtual images: Output image using PHP streaming
 - Add fields for version, category, `hits`, metadata, language to `#__media_files`
-- New table: `#__media_atributes` with `media_files_id`, `media_type`, `key`, `value` to store stuff like ALT tag, video height, label etc. instead of storing in params field (because in separate table the data can be searched faster).
+- New table: `#__media_attributes` with `media_files_id`, `media_type`, `key`, `value` to store stuff like ALT tag, video height, label, etcetera instead of storing in `params` field (because in separate table the data can be searched faster).
 
 ### Options for file location
 - **Original folder location without images/index.php and images/.htaccess** (default): 
@@ -20,9 +20,15 @@ For each item (`image`, `pdf` or whatever) in the filesystem, a database record 
   - Support for htaccess required
   - ACL possible
   - Possible performance loss
+  - Location configurable
 - **Hashed filenames**:
   - Support for htaccess required
-  - Needed to guarantee anonymity of file names 
+  - Needed to guarantee anonymity of file names
+  - Location configurable
+
+### Conventions for filename standards while uploading:
+- Language indication: `FILENAME_en-GB.jpg` / `FOLDER/en-GB/FILENAME.jpg`
+- No language code means default language for database entry
 
 ### SFTP Upload for Hashed filenames
 - Files are uploaded using SFTP to `/images` with option for subfolders (example: `images/products/honda.jpg`)
@@ -32,4 +38,4 @@ For each item (`image`, `pdf` or whatever) in the filesystem, a database record 
 - PHP script outputs actual file (example: `files/cda9879878787878bb78b7b77b.jpg`)
 
 ### Multilingual
-@todo: filename conventions for same image name for different languages, or different language-specific image names
+@todo: different language-specific image names
