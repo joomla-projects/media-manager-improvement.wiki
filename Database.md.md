@@ -8,7 +8,7 @@ For each item (`image`, `pdf` or whatever) in the filesystem, a database record 
   - Marco creates inotify script
 
 - Custom fields
-- Add fields for version, `catid`, `hits`, `language` to `#__media_files`
+- Add fields for `version`, `catid`, `hits`, `language` to `#__media_files`
 - New table: `#__media_attributes` with `media_files_id`, `media_type`, `key`, `value` to store stuff like ALT tag, video height, label, etcetera instead of storing in `params` field (because in separate table the data can be searched faster).
 
 ### Categories
