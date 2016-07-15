@@ -26,7 +26,7 @@ Following the example of https://github.com/yireo/plg_media-editor_example, a re
 ## Pending (short term)
 
 ### General
-- Update project with Joomla 3.6.0
+- Update project with Joomla 3.6.0 (Peter Martin, Roland Dalmulder)
 
 ### Media Type
 The new setup allows for the introduction of new types. The types `pdf`, `video` and `image` have already been incorporated, but the idea is to also work on `svg` support because it is the most complex and needs to be most flexible. It is a perfect test-case to see if things are working as they should.
