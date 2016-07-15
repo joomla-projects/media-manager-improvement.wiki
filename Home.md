@@ -56,7 +56,7 @@ Add preliminary Flysystem support: Currently the new setup includes "preliminary
 
 Also see "Long term".
 
-*Involved: Jisse Reitsma, Marco Dings*
+*Involved: Jisse Reitsma, Marco Dings, Niels Nübel*
 
 ### Tree navigation
 The original MVC structure of navigating through files has been revamped, replacing for instance IFRAMEs with AJAX calls. There are still some pending features to mark the functionality as stable:
@@ -71,7 +71,7 @@ Current issues:
 - Lazy loading of images
 - Large images slow down speed too much. Either set maximum or autocreate thumbnails
 
-*Involved: Dimitris Grammatikogiannis, Jisse Reitsma, Roland Dalmulder*
+*Involved: Dimitris Grammatikogiannis, Jisse Reitsma, Roland Dalmulder, Niels Nübel*
 
 ### Fix modal popup
 The current work has broken the functionality of the modal popup to insert images into other components (like `com_content`). This needs to be fixed and possibly improved.
