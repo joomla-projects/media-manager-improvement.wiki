@@ -66,10 +66,11 @@ Current issues:
 - ~~Upload has not yet been tested~~
 - ~~Create Folder has not yet been tested~~
 - Drag & Drop file upload
+- ^C, ^V File upload
 - Lazy loading of images
 - Large images slow down speed too much. Either set maximum or autocreate thumbnails
 
-*Involved: (Dimitris Grammatikogiannis), Jisse Reitsma, Roland Dalmulder*
+*Involved: Dimitris Grammatikogiannis, Jisse Reitsma, Roland Dalmulder*
 
 ### Fix modal popup
 The current work has broken the functionality of the modal popup to insert images into other components (like `com_content`). This needs to be fixed and possibly improved.
