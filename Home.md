@@ -81,6 +81,12 @@ The current work has broken the functionality of the modal popup to insert image
 
 *Involved: Jisse Reitsma, Christiaan Klatte*
 
+### Search page
+A search page where the user can search for images throughout the full system.
+
+- Add a search page
+- Add filters for the search
+
 ### Webdesign cleanup
 Numerous HTML elements have gotten `style` attributes during the process of refactoring. All styling needs to be moved to CSS (and LESS?), all `style` attributes should be removed from HTML and in general, better styling needs to be applied.
 
