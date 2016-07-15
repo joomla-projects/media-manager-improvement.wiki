@@ -67,6 +67,7 @@ Current issues:
 - ~~Create Folder has not yet been tested~~
 - Drag & Drop file upload
 - ^C, ^V File upload
+- Search Tools (Filter images)
 - Lazy loading of images
 - Large images slow down speed too much. Either set maximum or autocreate thumbnails
 
