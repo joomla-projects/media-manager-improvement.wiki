@@ -26,6 +26,7 @@ Following the example of https://github.com/yireo/plg_media-editor_example, a re
 ## Pending (short term)
 
 ### General
+- Update wiki for Media Editor plugin (Jisse Reitsma)
 - ~~Update project with Joomla 3.6.0 (Peter Martin, Roland Dalmulder)~~
 - ~~Error COM_MEDIA_ERROR_NO_FILE_IN_DB when loading new images (Jisse Reitsma)~~
 
