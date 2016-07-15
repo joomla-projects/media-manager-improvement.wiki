@@ -4,6 +4,7 @@ Some guidelines for this project:
 - There is only 1 branch. No subbranching should be used, as a way not to overcomplicate things.
 - Commit frequently.
 - Create small Pull Requests.
+- Only use exceptions instead of returning a boolean.
 
 ## Setup of Joomla
 - Setup of Joomla can be done with any of the sample data sets. We don't care.
