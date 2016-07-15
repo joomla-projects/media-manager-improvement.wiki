@@ -35,6 +35,8 @@ The new setup allows for the introduction of new types. The types `pdf`, `video`
 - Item parameters (how to build the SVG in frontend)
 - JLayout specific for 1 item
 - ACL support per item / per upload
+- Possible formats: Audio, Virtual Reality, Panorama
+- Possible external formats (Youtube, Vimeo, Slideshare)
 
 *Involved: Marco Dings, Jisse Reitsma*
 
