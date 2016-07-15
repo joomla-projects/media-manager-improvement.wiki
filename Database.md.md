@@ -7,9 +7,13 @@ For each item (`image`, `pdf` or whatever) in the filesystem, a database record 
   - Cronjob to manually synchronize
   - Marco creates inotify script
 
-- Virtual images: Output image using PHP streaming
-- Add fields for version, category, `hits`, `language` to `#__media_files`
+- Custom fields
+- Add fields for version, `catid`, `hits`, `language` to `#__media_files`
 - New table: `#__media_attributes` with `media_files_id`, `media_type`, `key`, `value` to store stuff like ALT tag, video height, label, etcetera instead of storing in `params` field (because in separate table the data can be searched faster).
+
+### Categories
+- Every folder should have corresponding category
+- Navigation includes category filter (besides language filter, access filter, etcetera)
 
 ### Options for file location
 - **Original folder location without images/index.php and images/.htaccess** (default): 
