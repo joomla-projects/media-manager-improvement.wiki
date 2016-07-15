@@ -7,4 +7,4 @@ Some guidelines for this project:
 
 ## Setup of Joomla
 - Setup of Joomla can be done with any of the sample data sets. We don't care.
-- After installation, go to **Database** and hit **Fix**.
+- After installation, go to **Database** and hit **Fix** (even if Joomla states "Database table structure is up to date."!).
