@@ -12,5 +12,6 @@ For each item (`image`, `pdf` or whatever) in the filesystem, a database record 
 - Files are automatically moved to `/files` with hash based upon original location in `images/` (example: `files/cda9879878787878bb78b7b77b.jpg`)
 - Images are served with an URL from `/images` (example: http://example.com/images/products/honda.jpg)
 - Image is rewritten using an `.htaccess` rewrite (example: `images/index.php?file=products/honda.jpg`)
+- PHP script outputs actual file (example: `files/cda9879878787878bb78b7b77b.jpg`)
 
 ### Multilingual
