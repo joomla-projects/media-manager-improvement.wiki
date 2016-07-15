@@ -5,6 +5,7 @@ Some guidelines for this project:
 - Commit frequently.
 - Create small Pull Requests.
 - Only use exceptions instead of returning a boolean.
+- Use strict comparison === instead of ==
 
 ## Setup of Joomla
 - Setup of Joomla can be done with any of the sample data sets. We don't care.
