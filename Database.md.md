@@ -1,21 +1,18 @@
 For each item (`image`, `pdf` or whatever) in the filesystem, a database record is created.
 
-- Button to create database records for all files
+- Creating database records / cleaning obsolete database records
+  - When AJAX view is loaded, create database record per file on the fly
+  - Button to create database records for all files (ala SmartSearch)
+  - CLI tool to manually synchronize
+  - Cronjob to manually synchronize
+  - Marco creates inotify script
 
 - Virtual images: Output image using PHP streaming
 - Additional fields for ACLs, parameters, multilingual, versioning, etc
-- Cleaning up old records for deleted files (via a button)
-- Upload new files via FTP
 
-### FTP Upload
-- Files are uploaded using FTP to `/images` with option for subfolders (example: `images/products/honda.jpg`)
-- Files are automatically moved to `/files` with hash based upon original location in `images/` (example: `files/cda9879878787878bb78b7b77b.jpg`) and a database record is created
-- Images are served with an URL from `/images` (example: http://example.com/images/products/honda.jpg)
-- Image is rewritten using an `.htaccess` rewrite (example: `images/index.php?file=products/honda.jpg`)
-- PHP script outputs actual file (example: `files/cda9879878787878bb78b7b77b.jpg`)
 
-### Options
-- **Original folder location without images/index.php and images/.htaccess**: 
+### Options for file location
+- **Original folder location without images/index.php and images/.htaccess** (default): 
   - No support for htaccess needed
   - No performance loss
   - No ACL possible
@@ -26,6 +23,13 @@ For each item (`image`, `pdf` or whatever) in the filesystem, a database record 
 - **Hashed filenames**:
   - Support for htaccess required
   - Needed to guarantee anonymity of file names 
+
+### SFTP Upload for Hashed filenames
+- Files are uploaded using SFTP to `/images` with option for subfolders (example: `images/products/honda.jpg`)
+- Files are automatically moved to `/files` with hash based upon original location in `images/` (example: `files/cda9879878787878bb78b7b77b.jpg`) and a database record is created
+- Images are served with an URL from `/images` (example: http://example.com/images/products/honda.jpg)
+- Image is rewritten using an `.htaccess` rewrite (example: `images/index.php?file=products/honda.jpg`)
+- PHP script outputs actual file (example: `files/cda9879878787878bb78b7b77b.jpg`)
 
 ### Multilingual
 @todo: filename conventions for same image name for different languages, or different language-specific image names
