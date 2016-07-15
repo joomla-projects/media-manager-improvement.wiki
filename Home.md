@@ -46,7 +46,7 @@ For each item (image, pdf or whatever) in the filesystem, a database record is c
 - Cleaning up old records for deleted files (via a button)
 - Upload new files via FTP and synchronize database (via a button)
 
-*Involved: Jisse Reitsma, Niels Nübel, Marco Dings*
+*Involved: Jisse Reitsma, Niels Nübel, Marco Dings*, Peter Martin
 
 ### Flysystem
 Add preliminary Flysystem support: Currently the new setup includes "preliminary support" for FlySystem, meaning that there is an interface `MediaModelFileAdapterInterfaceFlysystem` that is kept in sync with the FlySystem adapter `AdapterInterface` and which is used by the `com_media` component.
@@ -69,7 +69,7 @@ Current issues:
 - Lazy loading of images
 - Large images slow down speed too much. Either set maximum or autocreate thumbnails
 
-*Involved: (Dimitris Grammatikogiannis), Jisse Reitsma*
+*Involved: (Dimitris Grammatikogiannis), Jisse Reitsma*, Roland Dalmulder
 
 ### Fix modal popup
 The current work has broken the functionality of the modal popup to insert images into other components (like `com_content`). This needs to be fixed and possibly improved.
