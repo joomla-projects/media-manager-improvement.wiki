@@ -1,0 +1,6 @@
+# Guidelines
+Some guidelines for this project:
+
+- There is only 1 branch. No subbranching should be used, as a way not to overcomplicate things.
+- Commit frequently.
+- Create small Pull Requests. 
