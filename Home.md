@@ -30,6 +30,11 @@ Following the example of https://github.com/yireo/plg_media-editor_example, a re
 - ~~Update project with Joomla 3.6.0 (Peter Martin, Roland Dalmulder)~~
 - ~~Error COM_MEDIA_ERROR_NO_FILE_IN_DB when loading new images (Jisse Reitsma)~~
 
+### Categories
+To implement various other features (access, meta-data, FlySystem) it would be ideal to have a virtual layer for managing things. We have decided to use the existing category system - one way or the other. This will change fundamentals of the current modelling.
+
+*Involved: Marco Dings, Jisse Reitsma, Allon?*
+
 ### Media Type
 The new setup allows for the introduction of new types. The types `pdf`, `video` and `image` have already been incorporated, but the idea is to also work on `svg` support because it is the most complex and needs to be most flexible. It is a perfect test-case to see if things are working as they should. Other cases are responsive images (`<picture>`, `srcset`).
 
@@ -54,12 +59,14 @@ For each item (image, pdf or whatever) in the filesystem, a database record is c
 ### Flysystem
 Add preliminary Flysystem support: Currently the new setup includes "preliminary support" for FlySystem, meaning that there is an interface `MediaModelFileAdapterInterfaceFlysystem` that is kept in sync with the FlySystem adapter `AdapterInterface` and which is used by the `com_media` component.
 
+Other actions on images also need to be integrated, for instance image manipulation using libraries like Imagine. The current `File` model would need to have a proxy to make the right callbacks into the right library.
+
 - Create new OOP based alternative for `JFile` (https://github.com/joomla-framework/filesystem)
 - A brainstorm on the consequences of FlySystem on the current table layout
 
 Also see "Long term".
 
-*Involved: Jisse Reitsma, Marco Dings, Niels Nübel*
+*Involved: Jisse Reitsma, Marco Dings, Niels Nübel, Allon*
 
 ### Tree navigation
 The original MVC structure of navigating through files has been revamped, replacing for instance IFRAMEs with AJAX calls. There are still some pending features to mark the functionality as stable:
@@ -96,6 +103,15 @@ A search page where the user can search for images throughout the full system.
 Numerous HTML elements have gotten `style` attributes during the process of refactoring. All styling needs to be moved to CSS (and LESS?), all `style` attributes should be removed from HTML and in general, better styling needs to be applied.
 
 *Involved: Christiaan Klatte*
+
+### Enhance upload features
+When uploading new files, there should be a plugin event `onMediaUpload` that then could be used for various tasks. By default, there would be a task that allows the current file to be stored under a new filename (using incremental aliases, in other words `myfile.png` and `myfile-1.png`). The original `JForm` XML field definition - used to upload the file - also is able to contain its own XML attributes (for instance `filters`) which is then forwarded as an additional parameter to the plugins. This will allow automatic filters to be applied to new uploads.
+
+- Incremental file aliasing
+- Media Manager upload events
+- JForm XML instructions
+
+*Involved: Dimitris Grammatikogiannis*
 
 ### Testing
 Well, testing everything.
