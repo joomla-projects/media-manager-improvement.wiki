@@ -33,6 +33,8 @@ Following the example of https://github.com/yireo/plg_media-editor_example, a re
 ### Categories
 To implement various other features (access, meta-data, FlySystem) it would be ideal to have a virtual layer for managing things. We have decided to use the existing category system - one way or the other. This will change fundamentals of the current modelling.
 
+Also, the GUI for managing specific categories (Edit Category) will need to include filesystem-specific attributes.
+
 *Involved: Marco Dings, Jisse Reitsma, Allon?*
 
 ### Media Type
