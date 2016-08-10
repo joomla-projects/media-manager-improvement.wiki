@@ -131,3 +131,6 @@ http://joomlamediamanager.yireo-dev.com/administrator/
 - Code sprint of Peter van Westen en Jisse Reitsma (mid 2015, FAILED)
 - Code sprint of Dimitris Grammatikogiannis and Jisse Reitsma (current)
 - Google Summer of Code: Abu Huraira Bin Aman ([GSOC](https://docs.joomla.org/GSOC_2016_Project_Ideas))
+
+## Other points
+- Proposal for help from [@pulsarinformatique](https://github.com/pulsarinformatique)
