@@ -70,6 +70,13 @@ Also see "Long term".
 
 *Involved: Jisse Reitsma, Marco Dings, Niels Nübel, Allon*
 
+### JavaScript-based item views
+The current draft of the item view shows a preview of the file at hand (for instance image previews, or a PDF viewer, or a `<video>` tag). Editing images is done via Media Editor Plugins. However, when editing a single image with multiple Media Editor Plugins, the file is stored to the filesystem every time again and again. Better would it be to refactor this into reusage of a `<canvas>`, which also brings in the possibility to daisy-chain Media Editor Plugins.
+
+To implement this, plugins that are chainable will have a protected variable `$chainable` and will be moved to a subpanel on the right.
+
+*Involved: Dimitris Grammatikogiannis*
+
 ### Tree navigation
 The original MVC structure of navigating through files has been revamped, replacing for instance IFRAMEs with AJAX calls. There are still some pending features to mark the functionality as stable:
 
@@ -77,7 +84,7 @@ Current issues:
 - ~~Delete button is broken~~
 - ~~Upload has not yet been tested~~
 - ~~Create Folder has not yet been tested~~
-- Drag & Drop file upload
+- Drag & Drop file upload (using HTML5 drag & drop)
 - ^C, ^V File upload
 - Search Tools (Filter images)
 - Lazy loading of images
@@ -114,6 +121,11 @@ When uploading new files, there should be a plugin event `onMediaUpload` that th
 - JForm XML instructions
 
 *Involved: Dimitris Grammatikogiannis*
+
+### Testing script for subcategories
+A PHP script (CLI) would need to be created to generate dummy `com_media` subcategories (with or without corresponding folders) containing dummy images. This script will then be used for benchmarking the Media Manager under heavier loads - both for performance and usability.
+
+*Involved: Christiaan Klatte, Peter Martin*
 
 ### Testing
 Well, testing everything.
