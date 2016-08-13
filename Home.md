@@ -8,6 +8,9 @@ This is not a "new" Media Manager but rather a cleanup. Currently the clone cont
 - Plugin events: Also see the following repos:
     - https://github.com/yireo/plg_media_example
     - https://github.com/yireo/plg_media-editor_example
+- Plugins
+    - Image Cropper plugin (Elmar Plantenga, Sander Potjer)
+    - Image Filters plugin (Dimitris Grammatikogiannis)
 - Item views: Preview of PDF, image, video
 - Improved navigation tree
 - Preliminary support for FlySystem
@@ -15,25 +18,12 @@ This is not a "new" Media Manager but rather a cleanup. Currently the clone cont
 - Drag & Drop behavior
 - Create subfolders automatically ("folder1/folder2/folder3")
 
-#### Media Editor
-Following the example of https://github.com/yireo/plg_media-editor_example, a real life plugin needs to be developed, that allows people to manipulate images in a good way. Ideally this would be some kind of reusable *vanilla* javascript plugin that can easily be implemented.
-
-- All media types (`pdf`, `video`, `image`)
-- Image specific (`image`): Rotating-scaling (image cropper), filtering (image filters),
-
-*Involved: Jisse Reitsma, Elmar Plantenga, Dimitris Grammatikogiannis*
-
 ## Pending (short term)
 
-### General
-- Update wiki for Media Editor plugin (Jisse Reitsma)
-- ~~Update project with Joomla 3.6.0 (Peter Martin, Roland Dalmulder)~~
-- ~~Error COM_MEDIA_ERROR_NO_FILE_IN_DB when loading new images (Jisse Reitsma)~~
-
 ### Categories
-To implement various other features (access, meta-data, FlySystem) it would be ideal to have a virtual layer for managing things. We have decided to use the existing category system - one way or the other. This will change fundamentals of the current modelling.
+To implement various other features (access, meta-data, FlySystem) it would be ideal to have a virtual layer for managing things. We have decided to use the existing category system - one way or the other. This will change fundamentals of the current modelling. Thanks to categories, the following can be added to folders: Owner, ACL, timestamps, sorting, counter.
 
-Also, the GUI for managing specific categories (Edit Category) will need to include filesystem-specific attributes.
+The GUI for managing specific categories (Edit Category) will need to include filesystem-specific attributes.
 
 *Involved: Marco Dings, Jisse Reitsma, Allon?*
 
@@ -77,13 +67,10 @@ To implement this, plugins that are chainable will have a protected variable `$c
 
 *Involved: Dimitris Grammatikogiannis*
 
-### Tree navigation
+### Folder navigation
 The original MVC structure of navigating through files has been revamped, replacing for instance IFRAMEs with AJAX calls. There are still some pending features to mark the functionality as stable:
 
 Current issues:
-- ~~Delete button is broken~~
-- ~~Upload has not yet been tested~~
-- ~~Create Folder has not yet been tested~~
 - Drag & Drop file upload (using HTML5 drag & drop)
 - ^C, ^V File upload
 - Search Tools (Filter images)
@@ -95,7 +82,6 @@ Current issues:
 ### Fix modal popup
 The current work has broken the functionality of the modal popup to insert images into other components (like `com_content`). This needs to be fixed and possibly improved.
 
-- ~~Restore original functionality~~
 - Add ACL support to limit uploads per media type (example: `svg`)
 
 *Involved: Jisse Reitsma, Christiaan Klatte*
