@@ -20,10 +20,20 @@ This is not a "new" Media Manager but rather a cleanup. Currently the clone cont
 
 ## Pending (short term)
 
+### General
+- Go through all code and add fixes for @todo items
+
 ### Categories
 To implement various other features (access, meta-data, FlySystem) it would be ideal to have a virtual layer for managing things. We have decided to use the existing category system - one way or the other. This will change fundamentals of the current modelling. Thanks to categories, the following can be added to folders: Owner, ACL, timestamps, sorting, counter.
 
 The GUI for managing specific categories (Edit Category) will need to include filesystem-specific attributes.
+
+- Create a new database field `parent_id`
+- Create a new database field `category_id`
+- Load category information when loading folder model. Create category otherwise.
+- Create a menu with "Images" and "Categories"
+- Add a task bar for batch processing (move, etc)
+- Rename "Folders" to "Categories" within GUI text
 
 *Involved: Marco Dings, Jisse Reitsma, Allon?*
 
@@ -41,6 +51,7 @@ The new setup allows for the introduction of new types. The types `pdf`, `video`
 ### Database
 For each item (image, pdf or whatever) in the filesystem, a database record is created. This works, but some more things need to be fixed:
 
+- Add an MD5 search when loading a file via `loadByPath`
 - Virtual images: Output image using PHP streaming
 - Additional fields for ACLs, parameters, Versioning, etc
 - Cleaning up old records for deleted files (via a button)
@@ -65,7 +76,7 @@ The current draft of the item view shows a preview of the file at hand (for inst
 
 To implement this, plugins that are chainable will have a protected variable `$chainable` and will be moved to a subpanel on the right.
 
-*Involved: Dimitris Grammatikogiannis*
+*Involved: Dimitris Grammatikogiannis, Elmar Plantenga*
 
 ### Folder navigation
 The original MVC structure of navigating through files has been revamped, replacing for instance IFRAMEs with AJAX calls. There are still some pending features to mark the functionality as stable:
@@ -76,6 +87,8 @@ Current issues:
 - Search Tools (Filter images)
 - Lazy loading of images
 - Large images slow down speed too much. Either set maximum or autocreate thumbnails
+- Allow for resizing the width of the left panel
+- Only expand categories/folders to a certain depth. Allow to expand or collapse categories.
 
 *Involved: Dimitris Grammatikogiannis, Jisse Reitsma, Roland Dalmulder, Niels Nübel*
 
@@ -123,7 +136,13 @@ Well, testing everything.
 ### FlySystem
 Implement support for FlySystem, to add support Dropbox, S3 / AWS, Google Drive. This requires a solid OOP approach of file handling. This will raise requirements to PHP 5.6.
 
+- Implement current FlySystem interface permanently
+- Create Media Storage Plugins for S3, Dropbox and others
+
 *Involved: Marco Dings, Jisse Reitsma*
+
+### Streaming files
+Because files are virtual now (with FlySystem integration complete) the original files can be moved elsewhere (for instance outside of the document root). For this to work, all image requests to `/images/` need to be rewritten using Apache rewrite rules (using a file `/images/.htaccess`) to `/images/index.php`. This allows for ACLs to be properly implemented as well.
 
 ### Other ideas / issues
 - ~~Check Ark Media Manager for example~~
