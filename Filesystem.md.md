@@ -5,6 +5,7 @@ There are two options to approach the issues of a folder hierarchy while keeping
     - Still editable via FTP, SSH and git
     - Low barrier for major part of end-users
 - Cons
+    - Local filesystem not needed for S3
 
 ## Virtual Hierarchy First ("categories"?)
 - Pros
