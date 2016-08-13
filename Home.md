@@ -1,6 +1,6 @@
 This wiki contains details of the temporary project for improving the Joomla Media Manager. This project is a clone of https://github.com/joomla-projects/media-manager-improvement and its commits are meant to be merged back into that original repository.
 
-- [Guidelines](Guidelines.md)
+- [Guidelines](Guidelines.md) - some notes on standards, plus procedure of setting up this Joomla project.
 
 ## Current
 This is not a "new" Media Manager but rather a cleanup. Currently the clone contains the following:
