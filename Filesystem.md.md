@@ -6,6 +6,12 @@ There are two options to approach the issues of a folder hierarchy while keeping
     - Low barrier for major part of end-users
 - Cons
 
-## Virtual Filesystem First
+## Virtual Hierarchy First ("categories"?)
 - Pros
+    - Additional features are already done in com_categories
+        - Tags
+        - ACLs
+        - Multilinguality
+        - Sorting
+        - Counter of sub-entities ("files")
 - Cons
