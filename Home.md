@@ -124,6 +124,9 @@ When uploading new files, there should be a plugin event `onMediaUpload` that th
 ### Testing script for subcategories
 A PHP script (CLI) would need to be created to generate dummy `com_media` subcategories (with or without corresponding folders) containing dummy images. This script will then be used for benchmarking the Media Manager under heavier loads - both for performance and usability.
 
+- Reuse categories (`com_xxx`) of Akeeba (?) - Please add documentation here!
+- Test script for dummy images ([example gist by Jisse](https://gist.github.com/jissereitsma/115b62ecb7689b4e5dc7a9aa02fe3c7a))
+
 *Involved: Christiaan Klatte, Peter Martin*
 
 ### Testing
