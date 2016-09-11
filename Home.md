@@ -18,10 +18,13 @@ This is not a "new" Media Manager but rather a cleanup. Currently the clone cont
 - Drag & Drop behavior
 - Create subfolders automatically ("folder1/folder2/folder3")
 
+## Tasks
+Identifiable tasks wil be extracted for the wiki into the milestone "Tasks / workbreakdown", and labeled "todo Generic"
+
 ## Pending (short term)
 
 ### General
-- Go through all code and add fixes for @todo items
+- Go through all code and add fixes for @todo items, these are listed as issues in the tracker
 
 ### Categories
 To implement various other features (access, meta-data, FlySystem) it would be ideal to have a virtual layer for managing things. We have decided to use the existing category system - one way or the other. This will change fundamentals of the current modelling. Thanks to categories, the following can be added to folders: Owner, ACL, timestamps, sorting, counter.
