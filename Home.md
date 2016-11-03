@@ -38,7 +38,7 @@ The GUI for managing specific categories (Edit Category) will need to include fi
 - Add a task bar for batch processing (move, etc)
 - Rename "Folders" to "Categories" within GUI text
 
-*Involved: Marco Dings, Jisse Reitsma, Allon?*
+*Involved: Marco Dings, Jisse Reitsma, Allon Moritz*
 
 ### Media Type
 The new setup allows for the introduction of new types. The types `pdf`, `video` and `image` have already been incorporated, but the idea is to also work on `svg` support because it is the most complex and needs to be most flexible. It is a perfect test-case to see if things are working as they should. Other cases are responsive images (`<picture>`, `srcset`).
@@ -72,7 +72,7 @@ Other actions on images also need to be integrated, for instance image manipulat
 
 Also see "Long term".
 
-*Involved: Jisse Reitsma, Marco Dings, Niels Nübel, Allon*
+*Involved: Jisse Reitsma, Marco Dings, Niels Nübel, Allon Moritz*
 
 ### JavaScript-based item views
 The current draft of the item view shows a preview of the file at hand (for instance image previews, or a PDF viewer, or a `<video>` tag). Editing images is done via Media Editor Plugins. However, when editing a single image with multiple Media Editor Plugins, the file is stored to the filesystem every time again and again. Better would it be to refactor this into reusage of a `<canvas>`, which also brings in the possibility to daisy-chain Media Editor Plugins.
@@ -131,6 +131,10 @@ A PHP script (CLI) would need to be created to generate dummy `com_media` subcat
 - Test script for dummy images ([example gist by Jisse](https://gist.github.com/jissereitsma/115b62ecb7689b4e5dc7a9aa02fe3c7a))
 
 *Involved: Christiaan Klatte, Peter Martin*
+
+### Unit testing & integration testing
+
+*Involved: Yves Hoppes*
 
 ### Testing
 Well, testing everything.
