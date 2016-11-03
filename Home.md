@@ -84,7 +84,16 @@ To implement this, plugins that are chainable will have a protected variable `$c
 ### Image transformations
 Images (and files) should be transformed using plugins (rotate, thumbnail) that are chainable (returning the image or file to the next plugin in line), where there is perhaps a workflow manager that allows on how these actions are chained (in what order, what happens when one plugin breaks the chain). Each plugin should have an `execute($image)` method that returns the modified `$image`.
 
-The plugins should not be called via an observer / observable pattern, but a Chain of Command - each plugin is able to execute its action ("command") on a file.
+The plugins should not be called via an observer / observable pattern, but a Chain of Command - each plugin is able to execute its action ("command") on a file. Plugins are then called upon from within the Media Manager panes when uploading new images, but also when detecting already uploaded images via FTP or git (import).
+
+- Plugin for creating thumbnails
+- Plugin for rotating images
+- Plugin for scaling images
+- Plugin for cropping images
+- (Plugin for adding watermarks)
+- Plugin for creating multiple images for responsiveness
+
+*Involved: Victor Vogel*
 
 ### Folder navigation
 The original MVC structure of navigating through files has been revamped, replacing for instance IFRAMEs with AJAX calls. There are still some pending features to mark the functionality as stable:
@@ -159,6 +168,11 @@ Well, testing everything.
 *Involved: Rene Kreijveld, Elisa Foltyn, Joris Stolker, Wilco Alsemgeest*
 
 ## Pending (long term)
+
+### Frontend rendering
+When there are multiple images bound together, because they are the same image in multiple formats, there should be a rendering mechanism (both in the WYSIWYG editor and in the frontend templating) to determine the right output.
+
+*Involved: Marco Dings, Niels Nubeln*
 
 ### FlySystem
 Implement support for FlySystem, to add support Dropbox, S3 / AWS, Google Drive. This requires a solid OOP approach of file handling. This will raise requirements to PHP 5.6.
