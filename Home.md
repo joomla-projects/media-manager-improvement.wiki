@@ -149,6 +149,7 @@ A PHP script (CLI) would need to be created to generate dummy `com_media` subcat
 *Involved: Christiaan Klatte, Peter Martin*
 
 ### Unit testing & integration testing
+Unit tests should be created to allow for testing all of the features that are going to be built. Plus, it will allow for the current code to be refactored to allow for better testing, thus becoming better code.
 
 *Involved: Yves Hoppes*
 
