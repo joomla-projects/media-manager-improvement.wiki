@@ -82,12 +82,11 @@ To implement this, plugins that are chainable will have a protected variable `$c
 *Involved: Dimitris Grammatikogiannis, Elmar Plantenga*
 
 ### Image transformations
-Images (and files) should be transformed using plugins (rotate, thumbnail) that are chainable (returning the image or file to the next plugin in line), where there is perhaps a workflow manager that allows on how these actions are chained (in what order, what happens when one plugin breaks the chain).
+Images (and files) should be transformed using plugins (rotate, thumbnail) that are chainable (returning the image or file to the next plugin in line), where there is perhaps a workflow manager that allows on how these actions are chained (in what order, what happens when one plugin breaks the chain). Each plugin should have an `execute($image)` method that returns the modified `$image`.
 
 ### Folder navigation
 The original MVC structure of navigating through files has been revamped, replacing for instance IFRAMEs with AJAX calls. There are still some pending features to mark the functionality as stable:
 
-Current issues:
 - Search Tools (Filter images by type, name, size, etcetera)
 - Allow for resizing the width of the left panel
 - Only expand categories/folders to a certain depth. Allow to expand or collapse categories.
@@ -105,7 +104,6 @@ The category view of items should include an option to drag and drop new files t
 ### Category page performance
 The category page needs to be checked for performance: How will it behave under large amounts of images in the same folder? How will the thumbnails be generated? Also make this correlate with automatic file actions (like creating thumbnails at upload time, rotating actions via plugins).
 
-Current issues:
 - Test with large number of files
 - Test with large filenames
 - Test with large files
