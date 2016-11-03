@@ -170,6 +170,7 @@ Because files are virtual now (with FlySystem integration complete) the original
 
 ### Other ideas / issues
 - Workflow manager to allow chaining actions on files (image resize, rotate, thumbnail, etc)
+    - Possibly using a graphical interface for chaining plugin actions
 - Herman Peeren created some kind of plugin (unconfirmed, link?)
 - Move various classes from `com_media` to namespaced Joomla Framework classes
 - Autoselect image on upload (https://issues.joomla.org/tracker/joomla-cms/9695)
