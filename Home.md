@@ -1,4 +1,8 @@
-This wiki contains details of the temporary project for improving the Joomla Media Manager. This project is a clone of https://github.com/joomla-projects/media-manager-improvement and its commits are meant to be merged back into that original repository.
+## TL&DR
+
+Create an mediamanager for that lives up to today’s users expectations in handling images for websites. The mediamanager should be extensible as for workflow, actions/transformation on media and also for supported mediatypes
+
+This wiki contains details of the project for improving the Joomla Media Manager.
 
 - [Guidelines](Guidelines.md) - some notes on standards, plus procedure of setting up this Joomla project.
 
