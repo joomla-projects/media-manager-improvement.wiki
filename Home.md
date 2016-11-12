@@ -97,7 +97,7 @@ The plugins should not be called via an observer / observable pattern, but a Cha
 - (Plugin for adding watermarks)
 - Plugin for creating multiple images for responsiveness
 
-*Involved: Victor Vogel*
+*Involved: Victor Vogel, Ufuk*
 
 ### Folder navigation
 The original MVC structure of navigating through files has been revamped, replacing for instance IFRAMEs with AJAX calls. There are still some pending features to mark the functionality as stable:
