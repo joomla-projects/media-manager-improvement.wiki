@@ -4,7 +4,7 @@ Create an mediamanager for that lives up to today’s users expectations in hand
 
 This wiki contains details of the project for improving the Joomla Media Manager.
 
-- [Guidelines](Guidelines.md) - some notes on standards, plus procedure of setting up this Joomla project.
+- [Guidelines](Guidelines) - some notes on standards, plus procedure of setting up this Joomla project.
 
 ## Current
 This is not a "new" Media Manager but rather a cleanup. Currently the clone contains the following:
@@ -29,6 +29,7 @@ Identifiable tasks wil be extracted for the wiki into the milestone "Tasks / wor
 
 ### General
 - Go through all code and add fixes for @todo items, these are listed as issues in the tracker
+- Make use of GitHub Projects (Marco, Jisse)
 
 ### Categories
 To implement various other features (access, meta-data, FlySystem) it would be ideal to have a virtual layer for managing things. We have decided to use the existing category system - one way or the other. This will change fundamentals of the current modelling. Thanks to categories, the following can be added to folders: Owner, ACL, timestamps, sorting, counter.
@@ -86,9 +87,14 @@ To implement this, plugins that are chainable will have a protected variable `$c
 *Involved: Dimitris Grammatikogiannis, Elmar Plantenga*
 
 ### Image transformations
-Images (and files) should be transformed using plugins (rotate, thumbnail) that are chainable (returning the image or file to the next plugin in line), where there is perhaps a workflow manager that allows on how these actions are chained (in what order, what happens when one plugin breaks the chain). Each plugin should have an `execute($image)` method that returns the modified `$image`.
+Images (and files) should be transformed using actions (rotate, thumbnail) that are chainable (returning the image or file to the next action in line), where
+there is perhaps a workflow manager that allows on how these actions are chained (in what order, what happens when one action breaks the chain). Each action
+should have an `execute($image)` method that returns the modified `$image`. There should be an interface `Joomla\MediaManager\Image\ActionInterface` (in
+`libraries/vendor/joomla-projects`).
 
-The plugins should not be called via an observer / observable pattern, but a Chain of Command - each plugin is able to execute its action ("command") on a file. Plugins are then called upon from within the Media Manager panes when uploading new images, but also when detecting already uploaded images via FTP or git (import).
+The actions should not be callable via an observer / observable pattern, but a Chain of Command - each action is able to execute its command on a file (via. Plugins are then called upon from within the Media Manager panes when uploading new images, but also when detecting already uploaded images via FTP or git (import).
+
+New actions could also be added via Joomla plugins in the end. For instance, a new plugin could add 4 or 5 different actions in a subfolder `actions/`. 
 
 - Plugin for creating thumbnails
 - Plugin for rotating images
@@ -97,7 +103,7 @@ The plugins should not be called via an observer / observable pattern, but a Cha
 - (Plugin for adding watermarks)
 - Plugin for creating multiple images for responsiveness
 
-*Involved: Victor Vogel, Ufuk*
+*Involved: Victor Vogel, Ufuk Avcu*
 
 ### Folder navigation
 The original MVC structure of navigating through files has been revamped, replacing for instance IFRAMEs with AJAX calls. There are still some pending features to mark the functionality as stable:
