@@ -1,5 +1,11 @@
-For each item (`image`, `pdf` or whatever) in the filesystem, a database record is created.
+# Task: Database entries
+For each item (`image`, `pdf` or whatever) in the filesystem, a database record is created. This works in the current state already to some extent, but some more things need to be fixed:
 
+- Add an MD5 search when loading a file via `loadByPath`
+- Virtual images: Output image using PHP streaming
+- Additional fields for ACLs, parameters, Versioning, etc
+- Cleaning up old records for deleted files (via a button)
+- Upload new files via FTP and synchronize database (via a button)
 - Creating database records / cleaning obsolete database records
   - When AJAX view is loaded, create database record per file on the fly
   - Button to create database records for all files (ala SmartSearch)
