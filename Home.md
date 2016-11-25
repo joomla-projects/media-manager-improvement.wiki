@@ -25,11 +25,11 @@ This is not a "new" Media Manager but rather a cleanup. Currently the clone cont
 ## Codesprint Vienna
 During a codesprint in Vienna on November 29th to December 1st, the following tasks (see below for a description) will be picked up:
 
-- General
-- Categories
-- Database
-- Image Transformations
-- Unit testing and integration testing
+- General (Marco Dings, Jisse Reitsma)
+- Categories (Allon Moritz)
+- Database (Jisse Reitsma)
+- Image Transformations (Victor Vogel)
+- Unit testing and integration testing (Yves Hoppes)
 
 ## Tasks
 Identifiable tasks wil be extracted for the wiki into the milestone "Tasks / workbreakdown", and labeled "todo Generic".
