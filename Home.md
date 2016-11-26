@@ -31,6 +31,8 @@ During a codesprint in Vienna on November 29th to December 1st, the following ta
 - [Image Transformations](Image_Transformations) (Victor Vogel)
 - [Unit Testing](Unit_Testing) (Yves Hoppes)
 
+---
+
 ## Tasks
 Identifiable tasks wil be extracted for the wiki into the milestone "Tasks / workbreakdown", and labeled "todo Generic".
 
@@ -53,7 +55,7 @@ Identifiable tasks wil be extracted for the wiki into the milestone "Tasks / wor
 - Expertise: PHP backend modelling, Joomla database standards
 
 ### [FlySystem](FlySystem)
-- Lead: ...
+- Lead: ?
 - Involved: Jisse Reitsma, Marco Dings, Niels Nübel, Allon Moritz
 - Expertise: PHP architecture, composer, FlySystem
 
@@ -71,6 +73,8 @@ Identifiable tasks wil be extracted for the wiki into the milestone "Tasks / wor
 - Lead: Yves Hoppes
 - Involved: Jisse Reitsma
 - Expertise: PHPUnit, Codeception
+
+---
 
 ### More tasks
 All other tasks not mentioned here above are moved to [Long Term Tasks](Long_Term_Tasks).
