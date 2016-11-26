@@ -6,21 +6,8 @@ This wiki contains details of the project for improving the Joomla Media Manager
 
 - [Guidelines](Guidelines) - some notes on standards, plus procedure of setting up this Joomla project.
 
-## Current status
-This is not a "new" Media Manager but rather a cleanup. Currently the clone contains the following:
-
-- Plugin events: Also see the following repos:
-    - https://github.com/yireo/plg_media_example
-    - https://github.com/yireo/plg_media-editor_example
-- Plugins
-    - Image Cropper plugin (Elmar Plantenga, Sander Potjer)
-    - Image Filters plugin (Dimitris Grammatikogiannis)
-- Item views: Preview of PDF, image, video
-- Improved navigation tree
-- Preliminary support for FlySystem
-- Database entries for media
-- Drag & Drop behavior
-- Create subfolders automatically (`folder1/folder2/folder3`)
+## Current state
+See [Current state](Current_State)
 
 ## Codesprint Vienna
 During a codesprint in Vienna on November 29th to December 1st, the following tasks (see below for a description) will be picked up:
@@ -77,7 +64,7 @@ Identifiable tasks wil be extracted for the wiki into the milestone "Tasks / wor
 ---
 
 ### More tasks
-All other tasks not mentioned here above are moved to [Long Term Tasks](Long_Term_Tasks).
+All other tasks not mentioned here above are moved to [Tasks](Tasks). This includes many tasks that have already attracted volunteers, but those tasks are depending on the main tasks on this page. So priority lies on this main page first.
 
 ## Other details
 Other details, like a history, are moved to [Others](Others).
