@@ -2,6 +2,22 @@
 
 ## Tasks pending the finishing of main tasks
 
+### Testing script for subcategories
+A PHP script (CLI) would need to be created to generate dummy `com_media` subcategories (with or without corresponding folders) containing dummy images. This script will then be used for benchmarking the Media Manager under heavier loads - both for performance and usability.
+
+- Reuse categories (`com_xxx`) of Akeeba (?) - Please add documentation here!
+- Test script for dummy images ([example gist by Jisse](https://gist.github.com/jissereitsma/115b62ecb7689b4e5dc7a9aa02fe3c7a))
+
+*Involved: Christiaan Klatte, Peter Martin*
+
+### Search page
+A search page where the user can search for images throughout the full system.
+
+- Add a search page
+- Add filters for the search
+
+*Involved: Roland Dalmulder*
+
 ### Fix modal popup
 The current work has broken the functionality of the modal popup to insert images into other components (like `com_content`). This needs to be fixed and possibly improved.
 
@@ -38,6 +54,11 @@ The category view of items should include an option to drag and drop new files t
 - ^C, ^V File upload
 
 *Involved: Marco Dings*
+
+### Testing
+Well, testing everything.
+
+*Involved: Rene Kreijveld, Elisa Foltyn, Joris Stolker, Wilco Alsemgeest*
 
 ### Cleanup
 Go through all code and add fixes for `@todo` items, these are listed as issues in the tracker

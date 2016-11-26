@@ -38,60 +38,26 @@ Identifiable tasks wil be extracted for the wiki into the milestone "Tasks / wor
 - Make use of GitHub Projects (Marco, Jisse)
 - Divide tasks among volunteers
 
-### [Categories](Categories.md)
-
+### [Categories](Categories)
 *Involved: Marco Dings, Jisse Reitsma, Allon Moritz*
 
-### Media Type
-See [Media Types](Media_Types.md).
+### [Media Types](Media_Types)
+`Involved: Marco Dings, Jisse Reitsma`
 
-*Involved: Marco Dings, Jisse Reitsma*
-
-### Database
-See [Database](Database.md).
-
+### [Database](Database)
 *Involved: Jisse Reitsma, Niels Nübel, Marco Dings, Peter Martin*
 
-### Flysystem
-See [FlySystem](FlySystem.md).
-
+### [FlySystem](FlySystem)
 *Involved: Jisse Reitsma, Marco Dings, Niels Nübel, Allon Moritz*
 
-### Item view
-See [Item View](Item_View.md).
-
+### [Item View](Item_View)
 *Involved: Dimitris Grammatikogiannis, Elmar Plantenga*
 
-### Image transformations
-See [Image Transformations](Image_Transformations).
-
+### [Image Transformations](Image_Transformations)
 *Involved: Jisse Reitsma, Victor Vogel, Ufuk Avcu*
 
-### Search page
-A search page where the user can search for images throughout the full system.
-
-- Add a search page
-- Add filters for the search
-
-*Involved: Roland Dalmulder*
-
-### Testing script for subcategories
-A PHP script (CLI) would need to be created to generate dummy `com_media` subcategories (with or without corresponding folders) containing dummy images. This script will then be used for benchmarking the Media Manager under heavier loads - both for performance and usability.
-
-- Reuse categories (`com_xxx`) of Akeeba (?) - Please add documentation here!
-- Test script for dummy images ([example gist by Jisse](https://gist.github.com/jissereitsma/115b62ecb7689b4e5dc7a9aa02fe3c7a))
-
-*Involved: Christiaan Klatte, Peter Martin*
-
-### Unit testing & integration testing
-Unit tests should be created to allow for testing all of the features that are going to be built. Plus, it will allow for the current code to be refactored to allow for better testing, thus becoming better code.
-
+### [Unit Testing](Unit_Testing)
 *Involved: Yves Hoppes*
-
-### Testing
-Well, testing everything.
-
-*Involved: Rene Kreijveld, Elisa Foltyn, Joris Stolker, Wilco Alsemgeest*
 
 ### Other tasks
 All other tasks, not mentioned here are moved to [Long Term Tasks](Long_Term_Tasks.md).
