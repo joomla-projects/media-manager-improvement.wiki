@@ -72,12 +72,8 @@ Identifiable tasks wil be extracted for the wiki into the milestone "Tasks / wor
 - Involved: Jisse Reitsma
 - Expertise: PHPUnit, Codeception
 
-### Other tasks
-All other tasks, not mentioned here are moved to [Long Term Tasks](Long_Term_Tasks.md).
-
-## Preview
-You can checkout this project by using this repo to checkout your sources directly. Alternatively, you can also use the site I have setup. Mail jisse@yireo.com for backend access:
-http://joomlamediamanager.yireo-dev.com/administrator/
+### More tasks
+All other tasks not mentioned here above are moved to [Long Term Tasks](Long_Term_Tasks).
 
 ## Other details
-Other details, like a history, are moved to [Others][Others.md].
+Other details, like a history, are moved to [Others](Others).
