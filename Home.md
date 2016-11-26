@@ -34,30 +34,43 @@ During a codesprint in Vienna on November 29th to December 1st, the following ta
 ## Tasks
 Identifiable tasks wil be extracted for the wiki into the milestone "Tasks / workbreakdown", and labeled "todo Generic".
 
-### General
-- Make use of GitHub Projects (Marco, Jisse)
-- Divide tasks among volunteers
+### [Project Management](Project_Management)
+- Involved: Marco Dings, Jisse Reitsma
 
 ### [Categories](Categories)
-*Involved: Marco Dings, Jisse Reitsma, Allon Moritz*
+- Lead: Allon Moritz
+- Involved: Marco Dings, Jisse Reitsma
+- Expertise: PHP backend modelling, Joomla com_categories
 
 ### [Media Types](Media_Types)
-`Involved: Marco Dings, Jisse Reitsma`
+- Lead: Jisse Reitsma
+- Involved: Marco Dings
+- Expertise: PHP backend modelling, PHP architecture
 
 ### [Database](Database)
-*Involved: Jisse Reitsma, Niels Nübel, Marco Dings, Peter Martin*
+- Lead: Jisse Reitsma
+- Involved: Niels Nübel, Marco Dings, Peter Martin
+- Expertise: PHP backend modelling, Joomla database standards
 
 ### [FlySystem](FlySystem)
-*Involved: Jisse Reitsma, Marco Dings, Niels Nübel, Allon Moritz*
+- Lead: ...
+- Involved: Jisse Reitsma, Marco Dings, Niels Nübel, Allon Moritz
+- Expertise: PHP architecture, composer, FlySystem
 
 ### [Item View](Item_View)
-*Involved: Dimitris Grammatikogiannis, Elmar Plantenga*
+- Lead: ?
+- Involved: Dimitris Grammatikogiannis, Elmar Plantenga, ...?
+- Expertise: JS MVVM framework?, Jasmin?
 
 ### [Image Transformations](Image_Transformations)
-*Involved: Jisse Reitsma, Victor Vogel, Ufuk Avcu*
+- Lead: ?
+- Involved: Jisse Reitsma, Victor Vogel, Ufuk Avcu
+- Expertise: PHP backend modelling, Joomla Filesystem package
 
 ### [Unit Testing](Unit_Testing)
-*Involved: Yves Hoppes*
+- Lead: Yves Hoppes
+- Involved: Jisse Reitsma
+- Expertise: PHPUnit, Codeception
 
 ### Other tasks
 All other tasks, not mentioned here are moved to [Long Term Tasks](Long_Term_Tasks.md).
