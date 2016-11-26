@@ -36,9 +36,9 @@ Identifiable tasks wil be extracted for the wiki into the milestone "Tasks / wor
 
 ### General
 - Make use of GitHub Projects (Marco, Jisse)
+- Divide tasks among volunteers
 
-### Categories
-See [Categories](Categories.md).
+### [Categories](Categories.md)
 
 *Involved: Marco Dings, Jisse Reitsma, Allon Moritz*
 

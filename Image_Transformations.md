@@ -1,4 +1,4 @@
-# Subproject: Image Transformations
+# Task: Image Transformations
 Images (and files) should be transformed using actions (rotate, thumbnail) that are chainable (returning the image or file to the next action in line), where
 there is perhaps a workflow manager that allows on how these actions are chained (in what order, what happens when one action breaks the chain). Each action
 should have an `execute($image)` method that returns the modified `$image`. There should be an interface `Joomla\MediaManager\Image\ActionInterface` (in
