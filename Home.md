@@ -39,12 +39,12 @@ Identifiable tasks wil be extracted for the wiki into the milestone "Tasks / wor
 
 ### [Database](Database)
 - Lead: Jisse Reitsma
-- Involved: Niels Nübel, Marco Dings, Peter Martin
+- Involved: Marco Dings, Peter Martin
 - Expertise: PHP backend modelling, Joomla database standards
 
 ### [FlySystem](FlySystem)
 - Lead: ?
-- Involved: Jisse Reitsma, Marco Dings, Niels Nübel, Allon Moritz
+- Involved: Jisse Reitsma, Marco Dings, Allon Moritz
 - Expertise: PHP architecture, composer, FlySystem
 
 ### [Item View](Item_View)
