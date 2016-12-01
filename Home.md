@@ -15,7 +15,8 @@ During a codesprint in Vienna on November 29th to December 1st, the following ta
 - General (Marco Dings, Jisse Reitsma)
 - [Categories](Categories) (Allon Moritz)
 - [Database](Database) (Jisse Reitsma)
-- [Image Transformations](Image_Transformations) (Victor Vogel)
+- [Image Transformations](Image_Transformations) (Ufuk Uvcu)
+- [Presentation And Mockup](Presentation And Mockup) (Ufuk Uvcu)
 - [Unit Testing](Unit_Testing) (Yves Hoppes)
 
 ---
