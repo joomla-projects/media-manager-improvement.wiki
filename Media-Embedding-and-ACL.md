@@ -1,0 +1,1 @@
+The embedding of media references for processing and the associated presentation to the user in a secure way has proven a topic of controversie in terms of performance and security.
