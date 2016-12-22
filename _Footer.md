@@ -1,1 +1,1 @@
-Powered by people
+Joomla
