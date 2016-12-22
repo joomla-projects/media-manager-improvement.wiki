@@ -1,3 +1,6 @@
+> # Notice
+> This chapter needs to be reviewed by a project member as it doesn't contain accurate information anymore!
+
 # Task: Image Transformations
 Images (and files) should be transformed using actions (rotate, thumbnail) that are chainable (returning the image or file to the next action in line), where
 there is perhaps a workflow manager that allows on how these actions are chained (in what order, what happens when one action breaks the chain). Each action
