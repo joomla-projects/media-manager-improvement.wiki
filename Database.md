@@ -1,3 +1,6 @@
+> # Notice
+> This chapter needs to be reviewed by a project member as it doesn't contain accurate information anymore!
+
 # Task: Database entries
 For each item (`image`, `pdf` or whatever) in the filesystem, a database record is created. This works in the current state already to some extent, but some more things need to be fixed:
 
