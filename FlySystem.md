@@ -1,3 +1,6 @@
+> # Notice
+> This chapter needs to be reviewed by a project member as it doesn't contain accurate information anymore!
+
 # Task: Flysystem
 Add preliminary Flysystem support: Currently the new setup includes "preliminary support" for FlySystem, meaning that there is an interface `MediaModelFileAdapterInterfaceFlysystem` that is kept in sync with the FlySystem adapter `AdapterInterface` and which is used by the `com_media` component.
 
