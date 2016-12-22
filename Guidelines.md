@@ -1,3 +1,6 @@
+> # Notice
+> This chapter needs to be reviewed by a project member as it doesn't contain accurate information anymore!
+
 # Guidelines
 Some guidelines for this project:
 
