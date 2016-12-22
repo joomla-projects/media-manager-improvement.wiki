@@ -1,3 +1,6 @@
+> # Notice
+> This chapter needs to be reviewed by a project member as it doesn't contain accurate information anymore!
+
 # Task: Categories
 To implement various other features (access, meta-data, FlySystem) it would be ideal to have a virtual layer for managing things. We have decided to use the existing category system - one way or the other. This will change fundamentals of the current modelling. Thanks to categories, the following can be added to folders: Owner, ACL, timestamps, sorting, counter.
 
