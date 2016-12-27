@@ -24,6 +24,7 @@ Opening an image should allow the following editing features:
 - Crop
 - Resize
 - Rotate
+
 The different actions will be implemented through Joomla plugins.
 
 #### SVG support (optional)
