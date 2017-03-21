@@ -8,7 +8,7 @@ This wiki contains details of the project for improving the Joomla Media Manager
 Different people have different visions for the new media manager. To have a roadmap which is realistic, we assigned the most needed features to the 3.8 Joomla minor release. The ones, which will transform the media manager into a document management system, like ACL or categories and the ones which are more like “nice to have”, are pushed back to the next Joomla major versions.
 It will be very possible that some new features will appear over time or that we move defined ones to another Joomla release.
 
-### Joomla 3.8 (milestone 1)
+### Joomla 4.0 (milestone 1)
 #### Drag and drop
 Upload multiple media files through file upload, drag and drop or copy paste from clipboard into the actual folder. The progress should be visualized as well.
 
@@ -30,15 +30,15 @@ The different actions will be implemented through Joomla plugins.
 #### SVG support (optional)
 Allow to upload and view SVG files. As we need to consider all the security implications, this feature has an optional status.
 
-### Joomla 4.0
+### Joomla 4.x (milestone 2)
 
 #### Move images folder to media
 Moving the images folder to the media folder.
 
-### Joomla 4.x
-
 #### Cloud filesystems
 It will be possible to integrate cloud filesystems like Dropbox, AWS or WebDAV as sources for media files. preferable trough plugins.
+
+### Joomla 4.x
 
 #### Home folder
 A configuration setting which allows users from certain groups to only access their private home folder. Perhaps only in the media form field as a new setting.
